@@ -1,2 +1,3 @@
-# Wolly-the-White-Wandering-Aardvark
-A character profile website for Fans to submit their votes for the next episode.
+# Wolly-Wanders
+Wolly The White Wondering Aardvark Character Profile 
+
